@@ -19,6 +19,6 @@ Just fill in the form and click `generate`. Copy the output url or the <a href="
 - Project
 - [...]
 
-For more information on how to use the Web-GUI, please visit the [Web-GUI Wiki page](
+For more information on how to use the Web-GUI, please visit the [Web-GUI Wiki page](https://github.com/JMcrafter26/php-badges/wiki/WEB-GUI)
 
 **Feel free to use it as often as you want 😉**
