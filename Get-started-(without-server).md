@@ -19,4 +19,6 @@ Just fill in the form and click `generate`. Copy the output url or the <a href="
 - Project
 - [...]
 
+For more information on how to use the Web-GUI, please visit the [Web-GUI Wiki page](
+
 **Feel free to use it as often as you want 😉**
