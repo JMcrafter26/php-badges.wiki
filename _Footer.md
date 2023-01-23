@@ -1,8 +1,6 @@
 
-***
 
-
-<div style="font-weight: bold ; text-align: center" >(c) 2023 PHP-BADGES -JMCRAFTER26</div>
+**(c) 2023 PHP-BADGES by JMcrafter26**
 
 
 _Enjoying PHP-BADGES? Show some love by liking and sharing this repository. 
