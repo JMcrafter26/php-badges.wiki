@@ -13,6 +13,10 @@ I build a very simple and easy to understand GUI. You can view the GUI directly 
 
 ## How to use
 
-Just fill in the form and click `generate`. Copy the output url or the image tag (I recommend copying the image tag) and paste it wherever you need the badge, e.g.
+Just fill in the form and click `generate`. Copy the output url or the <a href="https://www.w3schools.com/tags/tag_img.asp" target="_blank" title="More info ↗️">Image tag</a> (I recommend copying the image tag) and paste it wherever you need the badge, e.g.
 - Github Repository 
-- Your
+- Website
+- Project
+- [...]
+
+**Feel free to use it as often as you want 😉**
